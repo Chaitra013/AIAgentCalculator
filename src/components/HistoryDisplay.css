@@ -1,0 +1,30 @@
+.history-display {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 320px; /* Match calculator width */
+  background-color: #f9f9f9;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.history-display h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.history-display ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history-display li {
+  padding: 5px 0;
+  border-bottom: 1px dashed #eee;
+  color: #555;
+}
+
+.history-display li:last-child {
+  border-bottom: none;
+}

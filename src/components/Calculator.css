@@ -1,0 +1,95 @@
+.calculator {
+  border-radius: 5px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+  background-color: #e0e0e0;
+  padding: 15px;
+  width: 320px;
+}
+
+.calculator.scientific {
+  width: 600px;
+}
+
+.calculator.scientific .buttons {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.calculator.scientific button {
+  width: auto;
+  font-size: 1.2em;
+}
+
+.calculator.programmer {
+  width: 480px;
+}
+
+.calculator.programmer .buttons {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.calculator.programmer button {
+  width: auto; /* Let grid handle width */
+  font-size: 1.2em;
+}
+
+
+.display {
+  grid-column: 1 / -1;
+  background-color: #e0e0e0;
+  color: #333;
+  font-size: 2.5em;
+  text-align: right;
+  padding: 10px 20px;
+}
+
+.buttons {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  font-size: 1.5em;
+  color: #333;
+  background-color: #f7f7f7;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 65px;
+  height: 55px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+button:active {
+  background-color: #ccc;
+}
+
+button.operator {
+  background-color: #ffab40;
+}
+
+button.operator:hover {
+  background-color: #ffc107;
+}
+
+button.zero {
+  grid-column: 1 / span 2;
+  width: auto;
+  border-radius: 30px;
+}
+
+.calculator.scientific button.zero {
+  grid-column: 4 / span 2;
+}
+
+button.light-gray {
+    background-color: #d6d6d6;
+}
